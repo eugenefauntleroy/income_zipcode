@@ -1,37 +1,17 @@
-# Income Analysis by Zip Code
+# Household Income Analysis by Geography
 
-This project uses Python, pandas, matplotlib, and seaborn to analyze a dataset containing income information segmented by ZIP codes. The purpose is to examine income distribution across different geographical areas and derive meaningful insights from the data.
+A data-analysis portfolio project by Michito Iwata, exploring how publicly available household income data can inform geographic market research.
 
-## Data Source
+## Current case study (December 2026)
 
-The data used in this project is loaded from a CSV file. Please ensure that the CSV file is in the correct path as specified in the notebook. The dataset contains income data for different ZIP codes.
+**[Selected Seattle-area ZCTAs | 2020–2024 ACS income screen](analysis_2024/README.md)**
 
-## Libraries Used
+A reproducible, source-documented analysis using official U.S. Census Bureau estimates, household counts, geographic identifiers and margins of error. It distinguishes area concentration from household count and avoids treating overlapping five-year estimates as annual change or income as purchase intent.
 
-- Pandas: Used for data manipulation and analysis.
-- Matplotlib: Used for creating static, animated, and interactive visualizations.
-- Seaborn: Used for making statistical graphics. It's built on top of matplotlib and closely integrated with pandas data structures.
+![Selected Seattle-area ZCTAs](analysis_2024/outputs/income_screen.svg)
 
-## Steps in the Analysis
+## Original exploratory notebook
 
-1. **Data Loading:** The notebook starts by loading the data from a CSV file into a pandas DataFrame.
+[`income_zipcode.ipynb`](income_zipcode.ipynb) is retained unchanged as an archived exploratory analysis of annual labels 2011–2021. It used pandas, NumPy and matplotlib to explore household-income bracket percentages, visualize average distributions and plot selected area profiles.
 
-2. **Initial Data Exploration:** The notebook uses `.info()`, `.head()`, and `.describe()` functions to get an overview of the dataset and its statistical summary.
-
-3. **Data Visualization:** Several plots are created to understand the distribution of income across ZIP codes and potential relationships between variables. This includes a histogram, a box plot, and a correlation heatmap.
-
-## Problem Solved
-
-The analysis can help understand the distribution of income across different ZIP codes. This kind of analysis can be particularly useful for a variety of stakeholders:
-
-- Policymakers and government entities can use it to identify areas of wealth and poverty, inform policy decisions, and target resources effectively.
-- Businesses can use it to identify potential markets based on income levels.
-- Researchers can use it to study socioeconomic factors and their effects on various outcomes.
-
-## Possible Use Cases
-
-While this project focuses on income data, the methods used can be applied to any dataset that requires exploratory analysis and visualization. For example:
-
-- Real estate companies could use similar methods to analyze house price data across different neighborhoods or cities.
-- Retail companies could analyze sales data across different stores or regions.
-- Public health organizations could analyze health outcome data across different demographic groups or geographical areas.
+The original CSV was loaded from a local Colab path and is not included here; its provenance and original outputs have not been independently reproduced. The historical analysis also treated ZCTA identifiers as numbers, used unweighted means over areas and did not fully account for missing medians, overlapping estimate periods, inflation or margins of error. It is not recommended for current decision-making. The revised case study resolves these concerns for the stated one-period screening question using a documented Census data snapshot.
